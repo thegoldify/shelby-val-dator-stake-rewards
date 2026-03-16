@@ -1,0 +1,12 @@
+.glass {
+    background: rgba(22, 27, 34, 0.7);
+    backdrop-filter: blur(12px);
+    transition: transform 0.3s ease;
+}
+.glass:hover {
+    transform: translateY(-5px);
+    border-color: #238636;
+}
+input[type="range"] {
+    accent-color: #238636;
+}
